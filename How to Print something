@@ -1,0 +1,7 @@
+                                                    // How to Print something
+
+#include <stdio.h>
+int main(){
+  printf("Hello C");   // WE USE printf FUNCTION TO PRINT OUTPUT
+  return 0;
+}
